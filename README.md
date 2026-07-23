@@ -1,25 +1,30 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Frontend%20Developer&height=100&fontSize=70&fontAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&text=Full-Stack%20Developer&height=100&fontSize=70&fontAlign=50" />
 </div>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,prisma,nodejs,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,nodejs,nestjs,prisma,postgres,graphql,docker,git,github&theme=dark" />
 </div>
 
 <br/>
 
 ### 👋 Hi, I'm Vitaliy
-I am a Junior Frontend Developer with 1 year of hands-on experience in building modern, fast, and responsive web applications. I specialize in the React ecosystem and have successfully delivered multiple full-cycle projects.
 
-#### 🛠️ What I do:
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
-- **Backend / Data:** Prisma ORM, REST APIs
-- **Focus:** Developing scalable web apps, including complex **Admin Panels** with full CRUD operations.
+I'm a Full-Stack Developer with 1 year of hands-on experience building modern, scalable web applications. 
+I've been working on personal and freelance projects, gaining real-world experience — 
+and now I'm actively looking for my first team, whether that's a full-time position or freelance collaboration.
 
-#### 🚀 Currently
-- Expanding my knowledge in full-stack architecture.
-- Looking for exciting freelance opportunities or a Junior Frontend position.
+#### 🛠️ My Stack:
+- **Frontend:** Next.js, TypeScript, Tailwind CSS, Zustand, TanStack Query
+- **Backend:** NestJS, Prisma ORM, REST API, GraphQL
+- **Database:** PostgreSQL
+- **Tools:** Git, GitHub, Docker
+
+#### 🚀 Currently:
+- Open to joining a team as a Junior/Middle Full-Stack Developer
+- Available for freelance projects
 
 #### 📫 Let's connect:
 - **Email:** vitaliyn2008@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/vitaliy-necaev/
+- **Telegram:** [@VitaliyNecaev](https://t.me/VitaliyNecaev)
+- **WhatsApp:** [+380956452062](https://wa.me/380956452062) 
