@@ -3,28 +3,27 @@
 </div>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,nodejs,nestjs,prisma,postgres,graphql,docker,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,nestjs,prisma,graphql,postgres,docker,git,github&theme=dark" />
 </div>
 
 <br/>
 
 ### 👋 Hi, I'm Vitaliy
 
-I'm a Full-Stack Developer with 1 year of hands-on experience building modern, scalable web applications. 
-I've been working on personal and freelance projects, gaining real-world experience — 
-and now I'm actively looking for my first team, whether that's a full-time position or freelance collaboration.
+I'm a Full-Stack Developer with 1 year of hands-on experience building web applications.
+Most of my experience comes from personal and freelance projects, where I've worked on real features, solved practical problems, and learned how to build applications from the ground up.
 
 #### 🛠️ My Stack:
-- **Frontend:** Next.js, TypeScript, Tailwind CSS, Zustand, TanStack Query
-- **Backend:** NestJS, Prisma ORM, REST API, GraphQL
+- **Frontend:** Next.js, TypeScript, Tailwind CSS.
+- **Backend:** NestJS, Prisma, GraphQL.
 - **Database:** PostgreSQL
-- **Tools:** Git, GitHub, Docker
+- **Tools:** Git, GitHub, Docker.
 
 #### 🚀 Currently:
 - Open to joining a team as a Junior/Middle Full-Stack Developer
 - Available for freelance projects
 
 #### 📫 Let's connect:
-- **Email:** vitaliyn2008@gmail.com
+- **Email:** vitaliinechaiev2008@gmail.com
 - **Telegram:** [@VitaliyNecaev](https://t.me/VitaliyNecaev)
-- **WhatsApp:** [+380956452062](https://wa.me/380956452062) 
+- **WhatsApp:** [+380956452062](https://wa.me/380956452062)
